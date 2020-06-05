@@ -1,14 +1,12 @@
-- [ ] User authorization: signing up and logging in an user
+- [x] User authorization: signing up and logging in an user
 
-- [ ] Budget Tables - Input from users on their goals and constraints for their budgeting lifestyle
+- [x] Budget Tables - Input from users on their goals and constraints for their budgeting lifestyle
 
-- [ ] Debt payoff time calculator (input debt and how much paying per month)
-
-- [ ] Past savings chat to show progress/projected savings char for how much if they keep saving the same average amount of current
+- [x] FIRE Number & Years to Financial independence calculators - Based on user income and expenses
 
 - [ ] Blog with stories or insight from other users (can input their net worth and if they are financially free/in debt)(FIRE Styles filter)
 
-- [ ] Production README
+- [x] Production README
 
 ### Bonus Features
 
